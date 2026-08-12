@@ -4,6 +4,8 @@ A beginner-friendly HTML project created to practice and demonstrate the use of 
 
 This project displays a comparison of different laptops based on their specifications, price, product images, and official website links.
 
+##  Live Demo: https://thesumitbhalerao.github.io/Aug10_HW/
+
 ## 📌 Project Overview
 
 The webpage contains a laptop comparison table with the following information:
